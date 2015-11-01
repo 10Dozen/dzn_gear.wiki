@@ -1,4 +1,5 @@
-kit_nato_ar =
+
+    kit_nato_ar =
 	[
 	["<EQUIPEMENT >>  ","U_B_CombatUniform_mcam_tshirt","V_PlateCarrier2_rgr","","H_HelmetB_grass","G_Combat"],
 	["<PRIMARY WEAPON >>  ","arifle_MX_SW_pointer_F","100Rnd_65x39_caseless_mag",["","acc_pointer_IR","","bipod_01_F_snd"]],
